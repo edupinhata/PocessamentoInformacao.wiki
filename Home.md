@@ -1,4 +1,4 @@
-Resolução de Exercícios de Procesamento da Infomação 
+Resolução de Exercícios de Procesamento da Infomação (1Q 2017 - UFABC)
 
 Docente: Jesús P. Mena-Chalco 
 
