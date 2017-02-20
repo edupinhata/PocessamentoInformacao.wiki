@@ -1,5 +1,7 @@
 Resolução de Exercícios de Procesamento da Infomação 
+
 Docente: Jesus C. Mena 
+
 Assistente: Eduardo Pinhata 
 
 **Lista 2**
