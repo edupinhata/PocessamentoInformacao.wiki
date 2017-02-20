@@ -21,3 +21,18 @@ Assistente: Eduardo Pinhata
 * [1059.java](https://gist.github.com/edupinhata/4932ef38eb9161ae4f0cf352465eb0fd)
 
 **Lista 1**
+
+* [1042.java](https://gist.github.com/edupinhata/a49c0e222deb9d722322f153f94df71c)
+* [1041.java](https://gist.github.com/edupinhata/c8d48c5bf7cd2989bfcd418f6e00e393)
+* [1040.java](https://gist.github.com/edupinhata/532d50635ba2a7edbbc43d6093b5cff5)
+* [1037.java](https://gist.github.com/edupinhata/260d7b21abb426a164d289b1c0d3558c)
+* [1036.java](https://gist.github.com/edupinhata/25b9fd09bca689b07d38e1cac1911e7f)
+* [1035.java](https://gist.github.com/edupinhata/a564acd576382339685fc43e488d439a)
+* [1013.java](https://gist.github.com/edupinhata/ab96a0890793204d8073ffc8882cffea)
+* [1009.java](https://gist.github.com/edupinhata/b83dfdb61bca6ba3c6218fea344c4bab)
+* [1008.java](https://gist.github.com/edupinhata/998d2c24219bd697f51c520b6186f9e5)
+* [1006.java](https://gist.github.com/edupinhata/c6701846107b1e0118012035b2437a2b)
+* [1004.java](https://gist.github.com/edupinhata/2a71381a6369f1723a6f7ef574ca9fb8)
+* [1003.java](https://gist.github.com/edupinhata/03a12c71f3ea7a0af435e02ec3c4660b)
+* [1002.java](https://gist.github.com/edupinhata/a7d1a86bdfe982e572e5613eadcd394f)
+* [1001.java](https://gist.github.com/edupinhata/7819dd5fc621bd45a3518ff7b09c1cd6)
